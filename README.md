@@ -36,4 +36,6 @@ An interactive **Power BI** dashboard developed to analyze sales performance, op
 
 **Tanish Solanki**
 
-📧 Email: tanishsolanki3651@gmail.com
+B.Tech – Computer Science & Engineering (Big Data Analytics)
+
+Netaji Subhas University of Technology (NSUT)
